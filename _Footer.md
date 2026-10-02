@@ -1,0 +1,1 @@
+Danica Edition of [DCS Retribution](https://github.com/dcs-retribution/dcs-retribution) · [Code](https://github.com/krazyj83/dcs-retribution-danica-edition) · For anything not covered here, see the [Retribution wiki](https://github.com/dcs-retribution/dcs-retribution/wiki).
