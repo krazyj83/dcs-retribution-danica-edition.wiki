@@ -9,6 +9,11 @@ Every friendly base window has a **Base Inventory** tab showing what the base ho
 - **Warehouse stock:** one bar per category with amount and percentage. Green = 40% or more, amber = needs resupply, red = critical (under 20%) or empty. Hover a bar to see what it counts. Under the bars: fuel used by last mission's sorties and about how many turns the fuel lasts at that rate ("Out of fuel" in red when empty, "unlimited" when that setting is on).
 - **Stock history:** a chart beside the bars with fuel, ammunition, supplies and troops for every turn, plus a hollow "now" point. A point is recorded each turn when the mission is generated (after the 1% attrition); the last 200 turns are kept. Hover for the numbers, the change since the previous turn, weapons in store and sortie fuel used.
 - **Weapon stores:** grouped by type (air-to-air, bombs, rockets…), with a search box and an **Only low / empty** filter. The same weapon on different racks counts as one line (hover the name for how many). **Low** = fewer than 10, less than one load for a four-ship. Ground vehicles are left out (see Ground Forces HQ).
+- **Every base lists every weapon your air wing can carry**, at 0 where it has none, so you can see at a glance what each base has. New aircraft types add their weapons at the next turn.
+  - Weapons no squadron at the base carries are shown in grey when at 0; they never count as **empty** or **low**, and don't affect the base's supply status or map ring.
+  - **Only for squadrons here** hides those grey rows again.
+  - The summary line reads e.g. *443 weapon types · 45 in stock · for the squadrons here: 0 empty · 2 low*.
+  - In **Logistics → Inventory** the same full list shows, and **Restock all** at the main base fills only the weapons its squadrons carry and anything already in stock (restock a single other weapon to stock it ahead of new aircraft).
 - **Sync weapon stores from campaign** appears when the base has never been synced.
 - **Supply flights:** transfers heading to or leaving the base, planned or in flight.
 - **Ship rearming:** naval munitions crates the base can hand out (one per 50 ammunition).
