@@ -4,6 +4,7 @@ Newest first. Add a row for every new feature or fix and link it to its page.
 
 | Date | Change | Page |
 |---|---|---|
+| 2026-10-04 | **Supply route convoys:** 4 cargo trucks haul ammunition and supplies to the destination base; a convoy with a Convoy Escort flight waits at its start until the escort is within 5 nm (at most 60 minutes) | [[Player Convoy Routes]] |
 | 2026-10-04 | **Forward caches:** crates left in a drop zone stay there between missions until carried to a friendly base or destroyed; shown in the drop zone's map popup | [Drop Zones](Drop-Zones#forward-cache) |
 | 2026-10-03 | **CTLD garrison:** troops unloaded with CTLD that survive the mission are placed again next mission where they stood | [[CTLD Garrison]] |
 | 2026-10-03 | **Flights to drop zones:** Transport and Logistic flights can target a drop zone; Transport flights can be planned without cargo; new drop zones belong to the nearest friendly base | [[Drop Zones]] |
