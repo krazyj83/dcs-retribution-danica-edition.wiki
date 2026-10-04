@@ -20,6 +20,11 @@
 - [[Turn Report and Discord]]
 - [[Save Backups]]
 
+**Living world**
+- [[Era-Correct Units]]
+- [[Terrain Placement]]
+- [[CTLD Garrison]]
+
 **The enemy**
 - [[REDFOR AI and Logistics]]
 

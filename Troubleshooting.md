@@ -11,6 +11,8 @@
 | Base Inventory or the kneeboard says the weapon stores aren't synced | The base's stores were never synced: click **Sync weapon stores from campaign** in its Base Inventory tab. |
 | A convoy route shows only a line in the mission | No friendly base had spare armour; the log says the convoy was skipped. |
 | Player aircraft spawn with no weapons | That's **Player aircraft load from base stores** working: load with the ground crew. Switch it off in Settings → Base Supplies if you don't want it. |
+| A unit's buy button is greyed out with "Not in service until …" | The campaign date is before the unit's introduction year. Wait for that year, pick an older unit, or switch **Restrict unit purchases by date** off. See [[Era-Correct Units]]. |
+| A SAM site isn't where it is on the campaign map | [[Terrain Placement]] moved it off a slope, road or out of a town at mission start; `dcs.log` says why. |
 | A mission crashed and the turn was lost | Load the previous turn from `Saves\TurnBackups\<campaign>`. See [[Save Backups]]. |
 | The Discord text has a stray `\` before a symbol | That's the escaping that keeps Discord from formatting it; Discord hides the `\` when it shows the message. |
 | GitHub Desktop can't pull or push | A local commit contains `.venv` or other junk. Reset the local branch to `origin/dev` (files on disk are kept). |

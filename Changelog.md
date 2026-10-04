@@ -4,6 +4,12 @@ Newest first. Add a row for every new feature or fix and link it to its page.
 
 | Date | Change | Page |
 |---|---|---|
+| 2026-10-04 | **Forward caches:** crates left in a drop zone stay there between missions until carried to a friendly base or destroyed; shown in the drop zone's map popup | [Drop Zones](Drop-Zones#forward-cache) |
+| 2026-10-03 | **CTLD garrison:** troops unloaded with CTLD that survive the mission are placed again next mission where they stood | [[CTLD Garrison]] |
+| 2026-10-03 | **Flights to drop zones:** Transport and Logistic flights can target a drop zone; Transport flights can be planned without cargo; new drop zones belong to the nearest friendly base | [[Drop Zones]] |
+| 2026-10-03 | Drop zones and convoy routes always show after adding one (the map layer is ticked again); drop zone and route markers twice as large | [[Drop Zones]] |
+| 2026-10-02 | **Era-correct units:** units can't be bought (by you or the AI) before their introduction year at the current campaign date; New Game warns when the date is outside the map's period | [[Era-Correct Units]] |
+| 2026-10-02 | **Terrain placement:** parked ground sites moved off steep slopes and roads, and SAM/EWR/armour/missile sites out of town centres, at mission start | [[Terrain Placement]] |
 | 2026-10-02 | **Copy for Discord** in the Turn report window (split into parts over 2,000 characters); **Copy / Save charts image** on the Campaign tab | [[Turn Report and Discord]] |
 | 2026-10-02 | **Save backups per turn** in `Saves\TurnBackups\<campaign>`, last 10 kept by default | [[Save Backups]] |
 | 2026-10-02 | **Base Supply kneeboard page**: stock and weapons for your aircraft at departure, arrival and divert | [[Kneeboard Base Supply Page]] |

@@ -37,6 +37,7 @@ flowchart LR
 - **Supplies:** [[Logistics and Supply]] · [[Base Inventory and Map Rings]] · [[Damage and Supply Losses]]
 - **Player tools:** [[Drop Zones]] · [[Player Convoy Routes]] · [[Ship Rearming at Sea]] · [[Kneeboard Base Supply Page]]
 - **Reports and saves:** [[Turn Report and Discord]] · [[Save Backups]]
+- **Living world:** [[Era-Correct Units]] · [[Terrain Placement]]
 - **The enemy:** [[REDFOR AI and Logistics]]
 - **Everything else:** [[Map Features]] · [[Campaign Building]] · [[Other Additions]]
 

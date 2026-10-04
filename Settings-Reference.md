@@ -6,6 +6,7 @@ Every setting the Danica Edition adds to standard Retribution, with its place in
 
 | Setting | Default | What it does |
 |---|---|---|
+| Restrict unit purchases by date | on | Units can only be bought once in service at the current campaign date. See [[Era-Correct Units]]. |
 | Save backups to keep (one per turn) | 10 (0–100) | Keeps a copy of the save for each of the last N turns in `Saves\TurnBackups\<campaign>`. 0 = off. See [[Save Backups]]. |
 
 ## Campaign Management → Base Supplies
@@ -15,6 +16,7 @@ Every setting the Danica Edition adds to standard Retribution, with its place in
 | Base supply page on player kneeboards | on | Adds the [[Kneeboard Base Supply Page]] to every BLUEFOR player flight. |
 | Unlimited warehouse fuel | off | Sorties don't use warehouse fuel, and fuel isn't lost to the 1% per turn attrition. Destroyed fuel depots still cost fuel. |
 | Player aircraft load from base stores | on | Player aircraft starting on the ground at a friendly airfield spawn empty with 10% fuel and load from the base's stock with the ground crew. See [Logistics and Supply](Logistics-and-Supply#player-aircraft-load-from-the-bases-stores). |
+| Crates left in a drop zone stay there as a forward cache | on | See [Drop Zones](Drop-Zones#forward-cache). |
 
 ## Campaign Management → REDFOR Logistics
 
@@ -36,6 +38,8 @@ Details on [[REDFOR AI and Logistics]].
 
 | Setting | Default | What it does |
 |---|---|---|
+| CTLD troops stay in the field between missions | on | See [[CTLD Garrison]]. |
+| Move parked ground units off slopes, roads and town centres | on | See [[Terrain Placement]]. |
 | Build advanced IADS automatically (new campaigns) | on | See [Campaign Building](Campaign-Building#advanced-iads-built-automatically). |
 
 ## Campaign Management → HQ Automation

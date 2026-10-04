@@ -23,7 +23,8 @@ flowchart TB
    - Supply runs: a **LOGISTIC** flight with cargo loaded in its **Cargo** tab ([[Logistics and Supply]]).
    - Ground supply: draw a [[convoy route|Player Convoy Routes]], optionally with a Convoy Escort.
    - **Add Flight** warns when a base doesn't have the fuel or weapons a flight needs.
-4. **Generate the mission.** Every player flight's kneeboard gets a **Base Supply** page with what its bases hold. See [[Kneeboard Base Supply Page]].
+4. **New campaign?** The New Game wizard warns if the start date doesn't fit the map ([[Era-Correct Units]]); only units in service at the campaign date can be bought.
+5. **Generate the mission.** Every player flight's kneeboard gets a **Base Supply** page with what its bases hold. See [[Kneeboard Base Supply Page]].
 
 ## During the mission
 
