@@ -4,6 +4,7 @@ Newest first. Add a row for every new feature or fix and link it to its page.
 
 | Date | Change | Page |
 |---|---|---|
+| 2026-10-05 | **Convoy route waypoints:** left-click while drawing a route to add waypoints (Backspace undoes); the convoy drives through them in order, and drive time and escort cover follow the whole route | [[Player Convoy Routes]] |
 | 2026-10-04 | **Full weapon list per base:** every weapon of the air wing is listed at every base (0 where it has none); only the base's own squadrons' weapons count as empty or low | [[Base Inventory and Map Rings]] |
 | 2026-10-04 | **Supply route convoys:** 4 cargo trucks haul ammunition and supplies to the destination base; a convoy with a Convoy Escort flight waits at its start until the escort is within 5 nm (at most 60 minutes) | [[Player Convoy Routes]] |
 | 2026-10-04 | **Forward caches:** crates left in a drop zone stay there between missions until carried to a friendly base or destroyed; shown in the drop zone's map popup | [Drop Zones](Drop-Zones#forward-cache) |
